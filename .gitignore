@@ -1,0 +1,21 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*.pem
+*_key
+# Local data
+*.sqlite3
+*.db
+media/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Editors
+.idea/
+.vscode/
